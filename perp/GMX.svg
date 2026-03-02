@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xodm="http://www.corel.com/coreldraw/odm/2003" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 2500 2500">
+ <defs>
+  <linearGradient id="gmx_id0" gradientUnits="userSpaceOnUse" x1="1073" y1="234" x2="294" y2="2218">
+   <stop offset="0" style="stop-opacity:0.988235; stop-color:#03D1CF"></stop>
+   <stop offset="1" style="stop-opacity:1; stop-color:#4E09F8"></stop>
+  </linearGradient>
+ </defs>
+ <g id="gmx_Layer_x0020_1">
+  <metadata id="gmx_CorelCorpID_0Corel-Layer"></metadata>
+  <g id="gmx__1704368933472">
+   <polygon fill='none' points="0,0 2500,0 2500,2500 0,2500 "></polygon>
+   <polygon fill='url(#gmx_id0)' fill-rule='non-zero' points="2500,2161 1254,339 0,2161 1746,2161 1254,1466 1008,1831 746,1831 1254,1102 1983,2161 "></polygon>
+  </g>
+ </g>
+</svg>
